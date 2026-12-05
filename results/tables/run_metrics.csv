@@ -7,3 +7,7 @@ Dog_1_transformer_main_seed42,Dog_1,transformer_main,42,16,400,106321,106321,30,
 Patient_3_transformer_main_seed42,Patient_3,transformer_main,42,55,5000,132056,132056,30,19,43.654,1.6364,0.7218,0.6679,48.81,0.095,0.881,0.5901,37.5,98.01,48.24,9.99,1130,23,80,48
 Patient_4_transformer_main_seed42,Patient_4,transformer_main,42,72,5000,141321,141321,30,3,12.922,13.0,0.955,0.8362,76.19,0.425,0.5329,0.108,56.0,57.4,19.44,9.21,283,210,22,28
 Patient_6_transformer_main_seed42,Patient_6,transformer_main,42,30,5000,118431,118431,30,19,56.87,12.5636,0.9961,0.9784,94.21,0.5,0.9332,0.8217,71.36,99.86,82.41,7.34,2773,4,63,157
+Dog_1_transformer_ablation_nopos_seed42,Dog_1,transformer_ablation_nopos,42,16,400,104657,104657,30,2,9.96,2.4354,1.0,1.0,100.0,0.06,0.9663,0.6019,87.42,96.49,68.81,5.0,2916,106,20,139
+Patient_3_transformer_ablation_nopos_seed42,Patient_3,transformer_ablation_nopos,42,55,5000,130392,130392,30,16,43.655,1.6364,0.6379,0.641,53.75,0.17,0.8575,0.566,35.94,98.18,47.18,9.99,1132,21,82,46
+Patient_4_transformer_ablation_nopos_seed42,Patient_4,transformer_ablation_nopos,42,72,5000,139657,139657,30,13,12.938,13.0,1.0,1.0,94.74,0.055,0.6141,0.3292,28.0,87.63,22.4,9.21,432,61,36,14
+Patient_6_transformer_ablation_nopos_seed42,Patient_6,transformer_ablation_nopos,42,30,5000,116767,116767,30,6,59.254,12.5636,0.9941,0.9763,94.31,0.88,0.8287,0.7665,70.45,99.68,80.73,7.34,2768,9,65,155
