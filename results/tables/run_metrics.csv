@@ -1,0 +1,5 @@
+run_id,subject,model_type,seed,in_channels,seq_len,total_params,trainable_params,epochs_completed,best_epoch,train_time_sec,pos_weight,val_best_auroc,val_best_pr_auc,val_best_f1_pct,frozen_threshold,test_auroc,test_pr_auc_ap,test_sensitivity_pct,test_specificity_pct,test_f1_pct,test_ictal_prevalence_pct,test_tn,test_fp,test_fn,test_tp
+Dog_1_cnn_seed42,Dog_1,cnn,42,16,400,26497,26497,30,2,4.857,2.4354,1.0,1.0,100.0,0.305,0.9876,0.9402,91.82,98.71,84.88,5.0,2983,39,13,146
+Patient_3_cnn_seed42,Patient_3,cnn,42,55,5000,49313,49313,30,30,41.847,1.6364,0.7687,0.7581,66.03,0.12,0.8003,0.5206,68.75,76.67,36.29,9.99,884,269,40,88
+Patient_4_cnn_seed42,Patient_4,cnn,42,72,5000,57473,57473,30,13,12.36,13.0,0.9867,0.9417,88.89,0.24,0.5136,0.0955,24.0,81.74,15.79,9.21,403,90,38,12
+Patient_6_cnn_seed42,Patient_6,cnn,42,30,5000,37313,37313,30,21,50.091,12.5636,0.9957,0.9399,94.21,0.775,0.941,0.8308,73.64,99.57,82.23,7.34,2765,12,58,162

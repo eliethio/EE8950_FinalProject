@@ -1,0 +1,5 @@
+Subject,Fs_Hz,Channels,Samples_Per_Clip,Duration_Sec,Train_Ictal_Clips,Train_Interictal_Clips,Train_Pos_Weight,Train_Ictal_RMS,Train_Interictal_RMS,Train_Ictal_Mean_PtP,Train_Interictal_Mean_PtP,Train_Ictal_LineLength,Train_Interictal_LineLength
+Dog_1,400,16,400,1.001,147,358,2.435,150.68,37.7,780.11,193.67,12490.4,3042.0
+Patient_3,5000,55,5000,1.0,220,360,1.636,68.14,76.77,297.67,315.38,4259.3,4304.7
+Patient_4,5000,72,5000,1.0,10,130,13.0,146.18,513.47,588.19,1254.83,7836.1,7878.0
+Patient_6,5000,30,5000,1.0,165,2073,12.564,130.82,84.86,453.16,295.42,4752.0,5550.1

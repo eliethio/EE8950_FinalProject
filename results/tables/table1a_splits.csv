@@ -1,0 +1,13 @@
+Subject,Partition,Ictal_Clips,Interictal_Clips,Total_Clips,Split_Pct,Ictal_Prevalence_Pct,Seizure_Events,Interictal_Groups
+Dog_1,Train,147,358,505,13.37,29.11,4.0,6.0
+Dog_1,Val,31,60,91,2.41,34.07,1.0,1.0
+Dog_1,Test,159,3022,3181,84.22,5.0,,
+Patient_3,Train,220,360,580,27.1,37.93,5.0,6.0
+Patient_3,Val,107,172,279,13.04,38.35,2.0,1.0
+Patient_3,Test,128,1153,1281,59.86,9.99,,
+Patient_4,Train,10,130,140,18.59,7.14,1.0,3.0
+Patient_4,Val,10,60,70,9.3,14.29,1.0,1.0
+Patient_4,Test,50,493,543,72.11,9.21,,
+Patient_6,Train,165,2073,2238,37.69,7.37,3.0,34.0
+Patient_6,Val,60,643,703,11.84,8.53,1.0,9.0
+Patient_6,Test,220,2777,2997,50.47,7.34,,

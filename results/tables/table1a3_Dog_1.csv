@@ -1,0 +1,4 @@
+Partition,Ictal clips,Interictal clips,Actual split proportion,Seizures,Interictal groups
+Train,147,358,13.37% (505/3777),4,6
+Validation,31,60,2.41% (91/3777),1,1
+Test,159,3022,84.22% (3181/3777),N/A,N/A
