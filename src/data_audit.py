@@ -310,7 +310,7 @@ def audit_and_split(data_dir: str, out_dir: str, split_seed: int = 42, intericta
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data_dir", type=str, default="/content/drive/MyDrive/MSDS/EE8950/Data")
+    parser.add_argument("--data_dir", type=str, default="/content/local_data")
     parser.add_argument("--out_dir", type=str, default="results")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--interictal_block_size", type=int, default=60)

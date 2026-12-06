@@ -40,7 +40,7 @@ def inspect_mat_file(filepath):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data_dir", type=str, default="/content/drive/MyDrive/MSDS/EE8950/Data")
+    parser.add_argument("--data_dir", type=str, default="/content/local_data")
     args = parser.parse_args()
     data_dir = args.data_dir
 
