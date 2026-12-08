@@ -3,6 +3,7 @@
 You can reproduce the entire pipeline either by running **`EE8950ClassProject_Final.ipynb`** top-to-bottom in Google Colab or by executing the following sequential CLI commands from the repository root:
 
 ```bash
+# 0. Download 4 subject from huggingface into /content/local_data repo_id = "eliethio/iEEG_4subject_raw" filename = "eeg_4subjects_full_raw.zip"
 # 1. Inspect raw files, deduplicate via MD5, generate group-disjoint splits, and export Step 1 tables
 python src/audit_inspect.py --data_dir /content/local_data
 python src/data_audit.py --data_dir /content/local_data --out_dir results --seed 42
